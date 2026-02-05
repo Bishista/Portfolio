@@ -1,0 +1,449 @@
+/* ===================================
+   Responsive Design
+   =================================== */
+
+/* Large Tablets and Small Desktops */
+@media screen and (max-width: 1200px) {
+    .container {
+        padding: 0 1.5rem;
+    }
+    
+    .hero-title {
+        font-size: 5rem;
+    }
+    
+    .section-title {
+        font-size: 3rem;
+    }
+    
+    .intro-grid,
+    .about-grid {
+        gap: 3rem;
+    }
+    
+    .movement-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tablets */
+@media screen and (max-width: 992px) {
+    :root {
+        --spacing-lg: 3rem;
+        --spacing-xl: 4rem;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 80px;
+        flex-direction: column;
+        background: rgba(44, 24, 16, 0.98);
+        backdrop-filter: blur(10px);
+        width: 100%;
+        text-align: center;
+        transition: left 0.3s ease;
+        padding: 2rem 0;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-menu li {
+        margin: 1.5rem 0;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(8px, -8px);
+    }
+    
+    .hero-title {
+        font-size: 4rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-description {
+        font-size: 1.2rem;
+    }
+    
+    .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .intro-image {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .purpose-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    
+    .movement-header {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    .costumes-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+    
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-image {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+    }
+    
+    .footer-links ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* Mobile Devices */
+@media screen and (max-width: 768px) {
+    :root {
+        --spacing-md: 1.5rem;
+        --spacing-lg: 2.5rem;
+        --spacing-xl: 3rem;
+    }
+    
+    section {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    .hero {
+        height: 80vh;
+    }
+    
+    .hero-title {
+        font-size: 3rem;
+        letter-spacing: 2px;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+    }
+    
+    .hero-description {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .intro-text h2 {
+        font-size: 2.5rem;
+    }
+    
+    .intro-text p,
+    .about-text p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+    }
+    
+    .purpose-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .purpose-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .purpose-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    .purpose-card p {
+        font-size: 1rem;
+    }
+    
+    .movement-gallery {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .movement-card {
+        aspect-ratio: 4/5;
+    }
+    
+    .movement-description {
+        font-size: 1.1rem;
+        line-height: 1.8;
+    }
+    
+    .practice-content p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+    }
+    
+    .practice-content p:first-of-type::first-letter {
+        font-size: 3.5rem;
+    }
+    
+    .costume-image {
+        height: 350px;
+    }
+    
+    .costume-item h3 {
+        font-size: 1.8rem;
+    }
+    
+    .costume-item p {
+        font-size: 1.05rem;
+    }
+    
+    .symbolism-text {
+        padding: 2rem 1.5rem;
+    }
+    
+    .symbolism-text h3 {
+        font-size: 2rem;
+    }
+    
+    .symbolism-text li {
+        font-size: 1.05rem;
+        line-height: 1.8;
+    }
+    
+    .register-btn {
+        padding: 0.9rem 2.5rem;
+        font-size: 1rem;
+    }
+}
+
+/* Small Mobile Devices */
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .nav-container {
+        padding: 0 1rem;
+    }
+    
+    .logo img {
+        height: 40px;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+        letter-spacing: 1px;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.8rem;
+        letter-spacing: 1.5px;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+        padding-bottom: 1rem;
+    }
+    
+    .section-title::after {
+        width: 60px;
+        height: 2px;
+    }
+    
+    .intro-text h2 {
+        font-size: 2rem;
+    }
+    
+    .intro-text p,
+    .about-text p,
+    .practice-content p,
+    .movement-description {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+    
+    .purpose-icon {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .purpose-icon img {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .purpose-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .purpose-card p {
+        font-size: 0.95rem;
+    }
+    
+    .register-btn {
+        padding: 0.8rem 2rem;
+        font-size: 0.95rem;
+        width: 100%;
+    }
+    
+    .movement-card {
+        aspect-ratio: 3/4;
+    }
+    
+    .movement-overlay {
+        padding: 1.5rem 1rem;
+    }
+    
+    .movement-overlay p {
+        font-size: 0.9rem;
+    }
+    
+    .practice-content p:first-of-type::first-letter {
+        font-size: 3rem;
+    }
+    
+    .costume-image {
+        height: 300px;
+    }
+    
+    .costume-item h3 {
+        font-size: 1.5rem;
+    }
+    
+    .costume-item p {
+        font-size: 0.95rem;
+    }
+    
+    .symbolism-text {
+        padding: 1.5rem 1rem;
+    }
+    
+    .symbolism-text h3 {
+        font-size: 1.8rem;
+    }
+    
+    .symbolism-text li {
+        font-size: 0.95rem;
+        padding-left: 1.5rem;
+    }
+    
+    .footer-logo img {
+        height: 50px;
+    }
+    
+    .footer-logo p {
+        font-size: 1rem;
+    }
+    
+    .footer-links h4,
+    .footer-social h4 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Landscape orientation for mobile */
+@media screen and (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        height: 100vh;
+    }
+    
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    
+    .hero-content {
+        padding: 0 2rem;
+    }
+}
+
+/* High resolution displays */
+@media screen and (min-width: 1600px) {
+    .container {
+        max-width: 1600px;
+    }
+    
+    .hero-title {
+        font-size: 8rem;
+    }
+    
+    .section-title {
+        font-size: 4rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    .navbar,
+    .hamburger,
+    .scroll-indicator,
+    .register-btn,
+    .footer-social {
+        display: none;
+    }
+    
+    section {
+        page-break-inside: avoid;
+        padding: 2rem 0;
+    }
+    
+    body {
+        color: #000;
+        background: #fff;
+    }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .hero {
+        background-attachment: scroll;
+    }
+}
